@@ -17,7 +17,7 @@ This project applies **Machine Learning** to predict **cervical cancer risk** us
 ## **Installation & Usage**
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Jeevitha-55/cervical_cancer_ML_JK.git
+   git clone https://github.com/jeevitha-kumar2/cervical_cancer_ML_JK.git
 
    
 Navigate to the project directory:
